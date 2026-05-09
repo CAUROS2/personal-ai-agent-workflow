@@ -1,0 +1,19 @@
+# 示例配置，不要在仓库中提交真实 API Key。
+
+providers:
+  mimo:
+    base_url: "https://api.example.com/openai-compatible/v1"
+    api_key_env: "MIMO_API_KEY"
+    model: "mimo-v2.5"
+    usage: ["planner", "research", "reviewer"]
+  deepseek:
+    base_url: "https://api.deepseek.com"
+    api_key_env: "DEEPSEEK_API_KEY"
+    model: "deepseek-chat"
+    usage: ["coder", "batch-summary"]
+  zhipu:
+    base_url: "https://open.bigmodel.cn/api/paas/v4"
+    api_key_env: "ZHIPU_API_KEY"
+    model: "glm-4"
+    usage: ["research", "summary"]
+
